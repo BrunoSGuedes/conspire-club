@@ -1,0 +1,1712 @@
+/* ==========================================================================
+   CONSPIRE CLUB — Flagship Sportswear E-Commerce
+   Arquitetura Comercial: Nike.com.br + Adidas.com.br + Centauro.com.br
+   Identidade Visual Proprietária: Pantera Negra + Obsidian (#090B0E) +
+   Conspire Volt (#B8FF01) + Championship Gold (#D4AF37) sobre Vitrine Branca.
+   ========================================================================== */
+
+:root {
+  --white: #ffffff;
+  --gray-50: #f5f6f7;
+  --gray-100: #eceff1;
+  --gray-200: #e4e6ea;
+  --gray-300: #d1d5db;
+  --gray-500: #6b7280;
+  --gray-700: #374151;
+
+  /* DNA Oficial CONSPIRE */
+  --obsidian: #090b0e;
+  --obsidian-soft: #12161d;
+  --volt: #b8ff01;
+  --volt-hover: #c9ff3b;
+  --volt-ink: #3f6200;       /* Alto contraste sobre fundo claro */
+  --gold: #d4af37;
+  --gold-dark: #a68217;
+  --green-pix: #0d7a43;
+  --green-soft: #eaf7f0;
+
+  --max-w: 1440px;
+  --font-sans: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Barlow Condensed', 'Oswald', 'Arial Narrow', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--white);
+  color: var(--obsidian);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--white);
+  color: var(--obsidian);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+img { max-width: 100%; display: block; }
+
+.shell {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 36px;
+}
+
+/* ==========================================================================
+   1. PRE-HEADER DUPLO COM IDENTIDADE CONSPIRE (OBSIDIAN + VOLT + GOLD)
+   ========================================================================== */
+.top-promo-bar {
+  background: var(--obsidian);
+  color: var(--white);
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0 16px;
+  text-align: center;
+  border-bottom: 1px solid #1b212c;
+}
+
+.top-promo-bar strong {
+  color: var(--volt);
+  font-weight: 800;
+}
+
+.top-promo-bar span.dot {
+  margin: 0 14px;
+  color: var(--gold);
+}
+
+.pre-utility-bar {
+  background: var(--gray-50);
+  height: 34px;
+  font-size: 12px;
+  color: var(--obsidian);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.pre-utility-inner {
+  max-width: var(--max-w);
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pre-utility-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--obsidian);
+}
+
+.pre-utility-brand .gold-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  display: inline-block;
+  transform: rotate(45deg);
+}
+
+.pre-utility-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pre-utility-links button {
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--obsidian);
+  cursor: pointer;
+}
+
+.pre-utility-links button:hover {
+  color: var(--gray-500);
+}
+
+.pre-utility-links span.pipe {
+  color: var(--gray-300);
+}
+
+/* ==========================================================================
+   2. HEADER PRINCIPAL FLAGSHIP + ESCUDO PANTERA CONSPIRE + MEGA MENU
+   ========================================================================== */
+.flagship-header {
+  position: sticky;
+  top: 0;
+  z-index: 120;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.header-bar {
+  max-width: var(--max-w);
+  height: 70px;
+  margin: 0 auto;
+  padding: 0 36px;
+  display: grid;
+  grid-template-columns: 230px 1fr auto;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.logo-crest-img {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  background: var(--obsidian);
+  border: 1.5px solid var(--gold);
+  flex-shrink: 0;
+}
+
+.logo-text-stack {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.95;
+}
+
+.logo-word {
+  font-family: var(--font-display);
+  font-size: 29px;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--obsidian);
+}
+
+.logo-sub {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-top: 2px;
+}
+
+/* Menu Central */
+.primary-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 70px;
+  gap: 26px;
+}
+
+.nav-item-wrap {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.nav-top-btn {
+  height: 100%;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 0 2px;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--obsidian);
+  cursor: pointer;
+  transition: border-color 0.15s;
+  white-space: nowrap;
+}
+
+.nav-top-btn:hover,
+.nav-top-btn.active {
+  border-bottom-color: var(--obsidian);
+}
+
+.nav-top-btn.sale {
+  color: var(--obsidian);
+  position: relative;
+}
+
+.nav-top-btn.sale::after {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: var(--volt);
+  border: 1px solid var(--obsidian);
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.nav-top-btn.sale:hover,
+.nav-top-btn.sale.active {
+  border-bottom-color: var(--gold);
+}
+
+/* Mega-Menu Full Width no Hover */
+.mega-dropdown {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 70px;
+  background: var(--white);
+  border-bottom: 2px solid var(--obsidian);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.09);
+  display: none;
+  padding: 32px 0 36px;
+  z-index: 130;
+}
+
+.has-mega:hover .mega-dropdown {
+  display: block;
+}
+
+.mega-grid {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 36px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 36px;
+}
+
+.mega-col h4 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+  color: var(--obsidian);
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--volt);
+  display: inline-block;
+}
+
+.mega-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mega-col button {
+  background: none;
+  border: none;
+  font-size: 13.5px;
+  color: var(--gray-500);
+  cursor: pointer;
+  text-align: left;
+}
+
+.mega-col button:hover {
+  color: var(--obsidian);
+  text-decoration: underline;
+}
+
+/* Busca + Favoritos + Carrinho Direita */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  position: relative;
+  width: 215px;
+  transition: width 0.2s ease;
+}
+
+.search-box:focus-within {
+  width: 270px;
+}
+
+.search-box input {
+  width: 100%;
+  height: 38px;
+  background: var(--gray-100);
+  border: 1px solid transparent;
+  border-radius: 0;
+  padding: 0 38px 0 14px;
+  font-size: 13px;
+  color: var(--obsidian);
+}
+
+.search-box input::placeholder {
+  color: var(--gray-500);
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: var(--obsidian);
+  background: var(--white);
+}
+
+.search-box button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 38px;
+  height: 38px;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.icon-btn {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.15s;
+}
+
+.icon-btn:hover {
+  background: var(--gray-50);
+}
+
+.icon-badge {
+  position: absolute;
+  top: 3px;
+  right: 2px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 99px;
+  background: var(--obsidian);
+  color: var(--volt);
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   3. HERO FULL-BLEED COM ASSINATURA CONSPIRE (VOLT + GOLD + ESCUDO)
+   ========================================================================== */
+.hero-campaign {
+  position: relative;
+  width: 100%;
+  min-height: 555px;
+  background: var(--obsidian);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-bottom: 3px solid var(--gold);
+}
+
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(9,11,14,0.90) 0%, rgba(9,11,14,0.58) 48%, rgba(9,11,14,0.12) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 64px 36px;
+  color: var(--white);
+}
+
+.hero-eyebrow-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.hero-tag {
+  background: var(--volt);
+  color: var(--obsidian);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+}
+
+.hero-subtag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.hero-headline {
+  font-family: var(--font-display);
+  font-size: clamp(44px, 5.8vw, 74px);
+  font-weight: 800;
+  line-height: 0.94;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  max-width: 650px;
+  margin-bottom: 16px;
+}
+
+.hero-headline span.volt-word {
+  color: var(--volt);
+}
+
+.hero-sub {
+  font-size: 16px;
+  color: #e5e7eb;
+  max-width: 510px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Botões Sharp 0px com Identidade Conspire */
+.btn-sharp-volt,
+.btn-sharp-white,
+.btn-sharp-outline-white,
+.btn-sharp-black,
+.btn-sharp-green,
+.btn-sharp-gray {
+  height: 48px;
+  padding: 0 26px;
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  border: 1.5px solid transparent;
+}
+
+.btn-sharp-volt {
+  background: var(--volt);
+  color: var(--obsidian);
+  border-color: var(--volt);
+}
+
+.btn-sharp-volt:hover {
+  background: var(--volt-hover);
+  border-color: var(--volt-hover);
+}
+
+.btn-sharp-white {
+  background: var(--white);
+  color: var(--obsidian);
+}
+
+.btn-sharp-white:hover {
+  background: var(--volt);
+}
+
+.btn-sharp-outline-white {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.75);
+}
+
+.btn-sharp-outline-white:hover {
+  background: var(--white);
+  color: var(--obsidian);
+  border-color: var(--white);
+}
+
+.btn-sharp-black {
+  background: var(--obsidian);
+  color: var(--white);
+}
+
+.btn-sharp-black:hover {
+  background: #1f2633;
+}
+
+.btn-sharp-green {
+  background: var(--green-pix);
+  color: var(--white);
+}
+
+.btn-sharp-green:hover {
+  background: #095e33;
+}
+
+.btn-sharp-gray {
+  background: var(--white);
+  color: var(--obsidian);
+  border-color: var(--obsidian);
+}
+
+.btn-sharp-gray:hover {
+  background: var(--gray-50);
+}
+
+/* ==========================================================================
+   4. RÉGUA "ESCOLHA SEU TIME" (ESTILO CENTAURO / ADIDAS)
+   ========================================================================== */
+.section-block {
+  padding: 44px 0 12px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 16px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--obsidian);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title::before {
+  content: '';
+  width: 5px;
+  height: 24px;
+  background: var(--obsidian);
+  border-left: 3px solid var(--volt);
+  display: inline-block;
+}
+
+.carousel-nav-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.circle-arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 0;
+  background: var(--white);
+  border: 1px solid var(--gray-300);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.circle-arrow:hover {
+  background: var(--obsidian);
+  color: var(--volt);
+  border-color: var(--obsidian);
+}
+
+.teams-rail {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 4px 2px 12px;
+  scrollbar-width: none;
+}
+
+.teams-rail::-webkit-scrollbar { display: none; }
+
+.team-crest-btn {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 86px;
+  cursor: pointer;
+}
+
+.crest-circle {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: var(--gray-50);
+  border: 1.5px solid var(--gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.team-crest-btn:hover .crest-circle,
+.team-crest-btn.active .crest-circle {
+  border-color: var(--obsidian);
+  box-shadow: 0 0 0 2px var(--volt);
+  transform: translateY(-2px);
+}
+
+.team-crest-btn span {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--obsidian);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   5. CARDS 0PX SHARP (ASSINATURA ADIDAS + DETALHES CONSPIRE)
+   ========================================================================== */
+.horizontal-rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc(25% - 12px);
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  padding-bottom: 12px;
+}
+
+.adidas-card {
+  border: 1px solid transparent;
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  scroll-snap-align: start;
+  transition: border-color 0.12s ease;
+}
+
+.adidas-card:hover {
+  border-color: var(--obsidian);
+}
+
+.adidas-media {
+  position: relative;
+  aspect-ratio: 1 / 1.12;
+  background: var(--gray-100);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.adidas-media img.primary-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wish-heart-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  background: rgba(255, 255, 255, 0.92);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.wish-heart-btn.liked svg {
+  fill: var(--obsidian);
+  stroke: var(--obsidian);
+}
+
+.top-left-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--obsidian);
+  color: var(--volt);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  z-index: 2;
+}
+
+.top-left-badge.retro {
+  color: var(--gold);
+}
+
+.top-left-badge.stock {
+  background: var(--green-pix);
+  color: var(--white);
+}
+
+.floating-price-tag {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  background: var(--white);
+  border-left: 3px solid var(--volt);
+  padding: 4px 9px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  transition: transform 0.18s ease;
+  z-index: 2;
+}
+
+.adidas-card:hover .floating-price-tag {
+  transform: translateY(-5px);
+}
+
+.floating-price-tag .old {
+  font-size: 11.5px;
+  color: var(--gray-500);
+  text-decoration: line-through;
+}
+
+.floating-price-tag .now {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--obsidian);
+}
+
+.hover-thumbs-strip {
+  display: none;
+  gap: 2px;
+  padding: 2px 0 0;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.adidas-card:hover .hover-thumbs-strip {
+  display: flex;
+}
+
+.hover-thumbs-strip img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+.hover-thumbs-strip img:hover {
+  border-bottom-color: var(--obsidian);
+}
+
+.adidas-card-body {
+  padding: 10px 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.adidas-card-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--obsidian);
+  line-height: 1.32;
+  cursor: pointer;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 37px;
+}
+
+.adidas-card-cat {
+  font-size: 12.5px;
+  color: var(--gray-500);
+}
+
+.adidas-card-inst {
+  font-size: 12px;
+  color: var(--obsidian);
+  margin-top: 2px;
+}
+
+.adidas-card-inst strong {
+  color: var(--green-pix);
+}
+
+/* ==========================================================================
+   6. GRADE 3 COLUNAS EDITORIAL LIFESTYLE (ESTILO NIKE)
+   ========================================================================== */
+.lifestyle-trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 12px 0 36px;
+}
+
+.lifestyle-tile {
+  position: relative;
+  aspect-ratio: 3 / 3.85;
+  overflow: hidden;
+  background: var(--obsidian);
+  cursor: pointer;
+  border-bottom: 3px solid var(--gold);
+}
+
+.lifestyle-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.lifestyle-tile:hover img {
+  transform: scale(1.035);
+}
+
+.lifestyle-tile::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(9,11,14,0.78) 0%, rgba(9,11,14,0.06) 55%);
+}
+
+.lifestyle-caption {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  right: 28px;
+  z-index: 2;
+  color: var(--white);
+}
+
+.lifestyle-caption h3 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.pill-cta-volt {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 0 20px;
+  border-radius: 0;
+  background: var(--volt);
+  color: var(--obsidian);
+  font-size: 12.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ==========================================================================
+   7. BANNER COMERCIAL DE MEMBROS & COMBO COM MASCOTE OFICIAL VEX (#10)
+   Fundo #090B0E idêntico ao fundo de estúdio da Pantera, integração contínua!
+   ========================================================================== */
+.conspire-club-showcase {
+  background: #090b0e;
+  border: 1px solid #1e2532;
+  border-left: 5px solid var(--volt);
+  color: var(--white);
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.club-showcase-copy {
+  padding: 36px 40px;
+}
+
+.club-badge-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.club-tag-volt {
+  background: var(--volt);
+  color: var(--obsidian);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+}
+
+.club-tag-gold {
+  color: var(--gold);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.club-showcase-copy h3 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.98;
+  margin-bottom: 12px;
+}
+
+.club-showcase-copy h3 span {
+  color: var(--volt);
+}
+
+.club-showcase-copy p {
+  font-size: 14.5px;
+  color: #cbd5e1;
+  max-width: 560px;
+  line-height: 1.55;
+  margin-bottom: 22px;
+}
+
+.club-mascot-visual {
+  height: 100%;
+  max-height: 310px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  background: #090b0e;
+  position: relative;
+}
+
+.club-mascot-visual img {
+  height: 310px;
+  width: auto;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+/* ==========================================================================
+   8. CATÁLOGO COMPLETO COM BARRA STICKY NIKE ("OCULTAR FILTROS")
+   ========================================================================== */
+.nike-sticky-toolbar {
+  position: sticky;
+  top: 70px;
+  z-index: 80;
+  background: var(--white);
+  padding: 14px 0;
+  border-top: 1px solid var(--gray-200);
+  border-bottom: 1px solid var(--gray-200);
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.toolbar-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.toolbar-title-wrap h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.toolbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.toggle-filters-btn {
+  background: none;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sort-select {
+  height: 36px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  background: transparent;
+  cursor: pointer;
+}
+
+.catalog-body {
+  display: grid;
+  grid-template-columns: 236px 1fr;
+  gap: 36px;
+  padding-bottom: 72px;
+  align-items: start;
+}
+
+.catalog-body.filters-hidden {
+  grid-template-columns: 1fr;
+}
+
+.catalog-body.filters-hidden .nike-sidebar {
+  display: none;
+}
+
+.nike-sidebar {
+  position: sticky;
+  top: 142px;
+  max-height: calc(100vh - 160px);
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.sb-section {
+  border-bottom: 1px solid var(--gray-200);
+  padding: 16px 0;
+}
+
+.sb-section:first-child {
+  padding-top: 0;
+}
+
+.sb-section h3 {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+  color: var(--obsidian);
+}
+
+.sb-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sb-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--obsidian);
+  cursor: pointer;
+}
+
+.sb-item input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--obsidian);
+  margin-right: 9px;
+}
+
+.sb-item small {
+  color: var(--gray-500);
+  font-size: 12px;
+}
+
+.sb-sizes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.sb-sz {
+  height: 36px;
+  background: var(--white);
+  border: 1px solid var(--gray-300);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sb-sz:hover,
+.sb-sz.active {
+  border-color: var(--obsidian);
+  background: var(--obsidian);
+  color: var(--volt);
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 16px;
+}
+
+.catalog-body.filters-hidden .catalog-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* ==========================================================================
+   9. PDP ESTILO ADIDAS.COM.BR + SELO OFICIAL CONSPIRE
+   ========================================================================== */
+.pdp-view {
+  display: none;
+  padding: 24px 0 72px;
+}
+
+.pdp-view.active {
+  display: block;
+}
+
+.pdp-crumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.pdp-crumbs button {
+  background: none;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.pdp-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.pdp-photos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.pdp-photos-grid.single-photo {
+  grid-template-columns: 1fr;
+  max-width: 640px;
+}
+
+.pdp-photo-cell {
+  background: var(--gray-100);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.pdp-photo-cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pdp-sidebar {
+  position: sticky;
+  top: 96px;
+}
+
+.pdp-kicker-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gray-500);
+  margin-bottom: 6px;
+}
+
+.pdp-h1 {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.04;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.pdp-pricing-box {
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.pdp-pix-price {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--obsidian);
+}
+
+.pdp-size-boxes {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin: 10px 0 20px;
+}
+
+.pdp-sz-box {
+  height: 46px;
+  background: var(--white);
+  border: 1px solid var(--gray-300);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pdp-sz-box:hover {
+  border-color: var(--obsidian);
+}
+
+.pdp-sz-box.active {
+  background: var(--obsidian);
+  color: var(--volt);
+  border-color: var(--obsidian);
+}
+
+.conspire-authenticity-seal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--obsidian);
+  color: var(--white);
+  padding: 12px 14px;
+  border-left: 3px solid var(--gold);
+  margin-bottom: 18px;
+}
+
+.conspire-authenticity-seal img {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border: 1px solid var(--gold);
+  flex-shrink: 0;
+}
+
+.conspire-authenticity-seal strong {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--volt);
+}
+
+.conspire-authenticity-seal span {
+  font-size: 12px;
+  color: #d1d5db;
+}
+
+.pdp-accordion {
+  margin-top: 24px;
+  border-top: 1px solid var(--gray-200);
+}
+
+.pdp-accordion details {
+  border-bottom: 1px solid var(--gray-200);
+  padding: 16px 0;
+}
+
+.pdp-accordion summary {
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+
+.pdp-accordion details p,
+.pdp-accordion details ul {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--gray-700);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   10. FAIXA CLUBE CONSPIRE + RODAPÉ VAREJO COM IDENTIDADE OFICIAL
+   ========================================================================== */
+.club-join-banner {
+  background: var(--volt);
+  color: var(--obsidian);
+  padding: 32px 0;
+  border-top: 2px solid var(--obsidian);
+}
+
+.club-join-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.club-join-inner h3 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.retail-footer {
+  background: var(--obsidian);
+  color: #9ca3af;
+  margin-top: auto;
+}
+
+.footer-cols {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 56px 36px 40px;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr 1fr 1.1fr;
+  gap: 32px;
+}
+
+.retail-footer h4 {
+  font-family: var(--font-display);
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+}
+
+.retail-footer ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 13px;
+}
+
+.retail-footer button,
+.retail-footer a {
+  background: none;
+  border: none;
+  color: #9ca3af;
+  text-align: left;
+  cursor: pointer;
+}
+
+.retail-footer button:hover,
+.retail-footer a:hover {
+  color: var(--volt);
+  text-decoration: underline;
+}
+
+.footer-legal {
+  border-top: 1px solid #1b212c;
+  padding: 20px 36px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.footer-legal-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ==========================================================================
+   11. DRAWERS, MODAIS E BACKOFFICE (/admin)
+   ========================================================================== */
+.backdrop-layer,
+.modal-layer {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 11, 14, 0.62);
+  z-index: 300;
+  display: none;
+}
+
+.backdrop-layer.open {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.modal-layer.open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.bag-drawer {
+  width: 100%;
+  max-width: 440px;
+  background: var(--white);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.bag-head {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--gray-200);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bag-ship-bar {
+  padding: 12px 24px;
+  background: var(--obsidian);
+  color: var(--white);
+  font-size: 12.5px;
+}
+
+.ship-progress {
+  height: 4px;
+  background: #262f3f;
+  margin-top: 6px;
+}
+
+.ship-progress-fill {
+  height: 100%;
+  background: var(--volt);
+  transition: width 0.25s;
+}
+
+.bag-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bag-row {
+  display: grid;
+  grid-template-columns: 74px 1fr auto;
+  gap: 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.bag-row img {
+  width: 74px;
+  height: 88px;
+  object-fit: cover;
+  background: var(--gray-100);
+}
+
+.bag-foot {
+  padding: 20px 24px;
+  border-top: 1px solid var(--gray-200);
+  background: var(--gray-50);
+}
+
+.modal-box {
+  background: var(--white);
+  max-width: 820px;
+  width: 100%;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 32px;
+  position: relative;
+  border-top: 4px solid var(--obsidian);
+}
+
+.close-x {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 38px;
+  height: 38px;
+  background: var(--white);
+  border: 1px solid var(--gray-300);
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.inp {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--gray-300);
+  border-radius: 0;
+  font-size: 14px;
+  background: var(--white);
+}
+
+.inp:focus {
+  outline: none;
+  border-color: var(--obsidian);
+}
+
+textarea.inp {
+  height: auto;
+  padding: 10px 14px;
+}
+
+.admin-view {
+  display: none;
+  background: var(--gray-50);
+  padding: 32px 0 72px;
+}
+
+.admin-view.active {
+  display: block;
+}
+
+.admin-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.admin-kpi-box {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-top: 3px solid var(--obsidian);
+  padding: 20px;
+}
+
+.admin-kpi-box small {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gray-500);
+}
+
+.admin-kpi-box strong {
+  display: block;
+  font-size: 26px;
+  font-weight: 800;
+  margin-top: 4px;
+}
+
+.admin-panel-card {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.tbl th, .tbl td {
+  padding: 11px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.tbl th {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: var(--gray-50);
+}
+
+.wa-floating {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 95;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #25d366;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+.toast-wrap {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 400;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toast-bar {
+  background: var(--obsidian);
+  color: var(--volt);
+  border-left: 4px solid var(--gold);
+  padding: 12px 22px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .shell, .header-bar, .pre-utility-inner, .hero-content { padding-left: 20px; padding-right: 20px; }
+  .primary-nav { display: none; }
+  .header-bar { grid-template-columns: auto 1fr; }
+  .horizontal-rail { grid-auto-columns: calc(50% - 8px); }
+  .lifestyle-trio, .conspire-club-showcase, .catalog-body, .pdp-layout, .footer-cols, .admin-kpis { grid-template-columns: 1fr; }
+  .catalog-grid, .catalog-body.filters-hidden .catalog-grid { grid-template-columns: repeat(2, 1fr); }
+  .nike-sidebar { position: static; max-height: none; }
+}

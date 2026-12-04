@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+.env
+.env.local
+node_modules/
+data/local_db.json
+*.log

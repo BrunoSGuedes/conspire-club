@@ -1,0 +1,4462 @@
+{
+  "categories": [
+    {
+      "slug": "camisa-jogador",
+      "name": "Camisas Versão Jogador",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "suggested_price_card": 229.9,
+      "suggested_price_ml_classic": 259.9,
+      "suggested_price_ml_premium": 279.9,
+      "default_sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ]
+    },
+    {
+      "slug": "conjunto-treino",
+      "name": "Conjuntos de Treino",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "suggested_price_card": 349.9,
+      "suggested_price_ml_classic": 389.9,
+      "suggested_price_ml_premium": 414.9,
+      "default_sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ]
+    },
+    {
+      "slug": "conjunto-infantil",
+      "name": "Conjuntos Infantis",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "suggested_price_card": 179.9,
+      "suggested_price_ml_classic": 209.9,
+      "suggested_price_ml_premium": 224.9,
+      "default_sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ]
+    },
+    {
+      "slug": "regata",
+      "name": "Regatas Esportivas",
+      "description": "Regata masculina em tecido respirável de secagem rápida com escudo oficial aplicado e caimento confortável para treinos, academia e dias quentes.",
+      "cost_wholesale": 85.0,
+      "cost_retail": 115.0,
+      "suggested_price_card": 189.9,
+      "suggested_price_ml_classic": 219.9,
+      "suggested_price_ml_premium": 234.9,
+      "default_sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "sku": "CSP-001",
+      "slug": "csp-001-milan-i-26-27-rubro-negra",
+      "name": "Camisa Puma Milan I 26/27 Rubro-Negra Jogador Masculina",
+      "team": "Milan",
+      "league": "Europa",
+      "brand": "Puma",
+      "category_slug": "camisa-jogador",
+      "edition": "I 26/27 Rubro-Negra",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-001-milan-i-26-27-rubro-negra-1.jpg",
+        "assets/products/csp-001-milan-i-26-27-rubro-negra-2.jpg",
+        "assets/products/csp-001-milan-i-26-27-rubro-negra-3.jpg"
+      ],
+      "tags": [
+        "puma",
+        "milan",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "sku": "CSP-002",
+      "slug": "csp-002-selecao-noruega-i-2026-vermelha",
+      "name": "Camisa Nike Seleção Noruega I 2026 Vermelha Jogador Masculina",
+      "team": "Seleção Noruega",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "camisa-jogador",
+      "edition": "I 2026 Vermelha",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-002-selecao-noruega-i-2026-vermelha-1.jpg",
+        "assets/products/csp-002-selecao-noruega-i-2026-vermelha-2.jpg"
+      ],
+      "tags": [
+        "selecao-noruega",
+        "nike",
+        "selecoes"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "sku": "CSP-003",
+      "slug": "csp-003-barcelona-ii-26-27-azul-celeste",
+      "name": "Camisa Nike Barcelona II 26/27 Azul Celeste Jogador Masculina",
+      "team": "Barcelona",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "camisa-jogador",
+      "edition": "II 26/27 Azul Celeste",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-003-barcelona-ii-26-27-azul-celeste-1.jpg",
+        "assets/products/csp-003-barcelona-ii-26-27-azul-celeste-2.jpg",
+        "assets/products/csp-003-barcelona-ii-26-27-azul-celeste-3.jpg"
+      ],
+      "tags": [
+        "nike",
+        "barcelona",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "sku": "CSP-004",
+      "slug": "csp-004-real-madrid-retro-ii-99-00-preta-teka",
+      "name": "Camisa Adidas Real Madrid Retrô II 99/00 Preta Teka Masculina",
+      "team": "Real Madrid",
+      "league": "Retrô",
+      "brand": "Adidas",
+      "category_slug": "camisa-jogador",
+      "edition": "Retrô II 99/00 Preta Teka",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-004-real-madrid-retro-ii-99-00-preta-teka-1.jpg",
+        "assets/products/csp-004-real-madrid-retro-ii-99-00-preta-teka-2.jpg",
+        "assets/products/csp-004-real-madrid-retro-ii-99-00-preta-teka-3.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "real-madrid",
+        "classica",
+        "retro"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "sku": "CSP-005",
+      "slug": "csp-005-real-madrid-retro-iii-99-00-azul-teka",
+      "name": "Camisa Adidas Real Madrid Retrô III 99/00 Azul Teka Masculina",
+      "team": "Real Madrid",
+      "league": "Retrô",
+      "brand": "Adidas",
+      "category_slug": "camisa-jogador",
+      "edition": "Retrô III 99/00 Azul Teka",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-005-real-madrid-retro-iii-99-00-azul-teka-1.jpg",
+        "assets/products/csp-005-real-madrid-retro-iii-99-00-azul-teka-2.jpg",
+        "assets/products/csp-005-real-madrid-retro-iii-99-00-azul-teka-3.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "real-madrid",
+        "classica",
+        "retro"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "sku": "CSP-006",
+      "slug": "csp-006-benfica-i-26-27-vermelha",
+      "name": "Camisa Adidas Benfica I 26/27 Vermelha Jogador Masculina",
+      "team": "Benfica",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "camisa-jogador",
+      "edition": "I 26/27 Vermelha",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-006-benfica-i-26-27-vermelha-1.jpg",
+        "assets/products/csp-006-benfica-i-26-27-vermelha-2.jpg",
+        "assets/products/csp-006-benfica-i-26-27-vermelha-3.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "benfica",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "sku": "CSP-007",
+      "slug": "csp-007-selecao-espanha-i-copa-2026-patch-oficial",
+      "name": "Camisa Adidas Seleção Espanha I Copa 2026 Patch Oficial Jogador Masculina",
+      "team": "Seleção Espanha",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "camisa-jogador",
+      "edition": "I Copa 2026 Patch Oficial",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-007-selecao-espanha-i-copa-2026-patch-oficial-1.jpg",
+        "assets/products/csp-007-selecao-espanha-i-copa-2026-patch-oficial-2.jpg",
+        "assets/products/csp-007-selecao-espanha-i-copa-2026-patch-oficial-3.jpg"
+      ],
+      "tags": [
+        "selecao-espanha",
+        "adidas",
+        "selecoes"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "sku": "CSP-008",
+      "slug": "csp-008-chelsea-i-26-27-gola-polo-azul",
+      "name": "Camisa Nike Chelsea I 26/27 Gola Polo Azul Jogador Masculina",
+      "team": "Chelsea",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "camisa-jogador",
+      "edition": "I 26/27 Gola Polo Azul",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-008-chelsea-i-26-27-gola-polo-azul-1.jpg",
+        "assets/products/csp-008-chelsea-i-26-27-gola-polo-azul-2.jpg",
+        "assets/products/csp-008-chelsea-i-26-27-gola-polo-azul-3.jpg"
+      ],
+      "tags": [
+        "nike",
+        "chelsea",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "sku": "CSP-009",
+      "slug": "csp-009-chelsea-ii-26-27-preta-e-amarela",
+      "name": "Camisa Nike Chelsea II 26/27 Preta e Amarela Jogador Masculina",
+      "team": "Chelsea",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "camisa-jogador",
+      "edition": "II 26/27 Preta e Amarela",
+      "description": "Confeccionada em malha tecnológica de alta respirabilidade com microperfurações a laser nas zonas de suor, escudo termoaplicado em TPU de alta definição e modelagem atlética idêntica à utilizada pelos atletas em campo.",
+      "cost_wholesale": 100.0,
+      "cost_retail": 140.0,
+      "price_card": 229.9,
+      "price_compare_at": 271.28,
+      "price_ml_classic": 259.9,
+      "price_ml_premium": 279.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-009-chelsea-ii-26-27-preta-e-amarela-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "chelsea",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "sku": "CSP-010",
+      "slug": "csp-010-flamengo-i-rubro-negra-climacool",
+      "name": "Regata Adidas Flamengo I Rubro-Negra Climacool Masculina",
+      "team": "Flamengo",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "regata",
+      "edition": "I Rubro-Negra Climacool",
+      "description": "Regata masculina em tecido respirável de secagem rápida com escudo oficial aplicado e caimento confortável para treinos, academia e dias quentes.",
+      "cost_wholesale": 85.0,
+      "cost_retail": 115.0,
+      "price_card": 189.9,
+      "price_compare_at": 224.08,
+      "price_ml_classic": 219.9,
+      "price_ml_premium": 234.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-010-flamengo-i-rubro-negra-climacool-1.jpg",
+        "assets/products/csp-010-flamengo-i-rubro-negra-climacool-2.jpg"
+      ],
+      "tags": [
+        "flamengo",
+        "adidas",
+        "brasileirao"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "sku": "CSP-011",
+      "slug": "csp-011-flamengo-ii-branca-rubro-negra",
+      "name": "Regata Adidas Flamengo II Branca Rubro-Negra Masculina",
+      "team": "Flamengo",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "regata",
+      "edition": "II Branca Rubro-Negra",
+      "description": "Regata masculina em tecido respirável de secagem rápida com escudo oficial aplicado e caimento confortável para treinos, academia e dias quentes.",
+      "cost_wholesale": 85.0,
+      "cost_retail": 115.0,
+      "price_card": 189.9,
+      "price_compare_at": 224.08,
+      "price_ml_classic": 219.9,
+      "price_ml_premium": 234.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-011-flamengo-ii-branca-rubro-negra-1.jpg",
+        "assets/products/csp-011-flamengo-ii-branca-rubro-negra-2.jpg"
+      ],
+      "tags": [
+        "flamengo",
+        "adidas",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "sku": "CSP-012",
+      "slug": "csp-012-arsenal-marinho-e-azul-celeste",
+      "name": "Conjunto de Treino Adidas Arsenal Masculino — Marinho e Azul Celeste",
+      "team": "Arsenal",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Azul Celeste",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-012-arsenal-marinho-e-azul-celeste-1.jpg"
+      ],
+      "tags": [
+        "arsenal",
+        "adidas",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "sku": "CSP-013",
+      "slug": "csp-013-corinthians-preto-e-cinza",
+      "name": "Conjunto de Treino Nike Corinthians Masculino — Preto e Cinza",
+      "team": "Corinthians",
+      "league": "Brasileirão",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Cinza",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-013-corinthians-preto-e-cinza-1.jpg",
+        "assets/products/csp-013-corinthians-preto-e-cinza-2.jpg"
+      ],
+      "tags": [
+        "nike",
+        "corinthians",
+        "brasileirao"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "sku": "CSP-014",
+      "slug": "csp-014-manchester-united-preto-amarelo-e-azul",
+      "name": "Conjunto de Treino Adidas Manchester United Masculino — Preto, Amarelo e Azul",
+      "team": "Manchester United",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto, Amarelo e Azul",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-014-manchester-united-preto-amarelo-e-azul-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "manchester-united",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000015",
+      "sku": "CSP-015",
+      "slug": "csp-015-psg-marinho-e-rosa",
+      "name": "Conjunto de Treino Nike PSG Masculino — Marinho e Rosa",
+      "team": "PSG",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Rosa",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-015-psg-marinho-e-rosa-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "psg",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000016",
+      "sku": "CSP-016",
+      "slug": "csp-016-selecao-alemanha-roxo-e-preto",
+      "name": "Conjunto de Treino Adidas Seleção Alemanha Masculino — Roxo e Preto",
+      "team": "Seleção Alemanha",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Roxo e Preto",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-016-selecao-alemanha-roxo-e-preto-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-alemanha"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "sku": "CSP-017",
+      "slug": "csp-017-barcelona-marinho-e-coral",
+      "name": "Conjunto de Treino Nike Barcelona Masculino — Marinho e Coral",
+      "team": "Barcelona",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Coral",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-017-barcelona-marinho-e-coral-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "barcelona",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "sku": "CSP-018",
+      "slug": "csp-018-inter-de-milao-branco-e-marinho",
+      "name": "Conjunto de Treino Nike Inter de Milão Masculino — Branco e Marinho",
+      "team": "Inter de Milão",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Branco e Marinho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-018-inter-de-milao-branco-e-marinho-1.jpg",
+        "assets/products/csp-018-inter-de-milao-branco-e-marinho-2.jpg"
+      ],
+      "tags": [
+        "nike",
+        "inter-de-milao",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000019",
+      "sku": "CSP-019",
+      "slug": "csp-019-barcelona-preto-e-azul-royal",
+      "name": "Conjunto de Treino Nike Barcelona Masculino — Preto e Azul Royal",
+      "team": "Barcelona",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Azul Royal",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-019-barcelona-preto-e-azul-royal-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "barcelona",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000020",
+      "sku": "CSP-020",
+      "slug": "csp-020-milan-grafite-preto-e-vermelho",
+      "name": "Conjunto de Treino Puma Milan Masculino — Grafite, Preto e Vermelho",
+      "team": "Milan",
+      "league": "Europa",
+      "brand": "Puma",
+      "category_slug": "conjunto-treino",
+      "edition": "Grafite, Preto e Vermelho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-020-milan-grafite-preto-e-vermelho-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "milan",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000021",
+      "sku": "CSP-021",
+      "slug": "csp-021-selecao-holanda-preto-e-laranja",
+      "name": "Conjunto de Treino Nike Seleção Holanda Masculino — Preto e Laranja",
+      "team": "Seleção Holanda",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Laranja",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-021-selecao-holanda-preto-e-laranja-1.jpg"
+      ],
+      "tags": [
+        "selecao-holanda",
+        "selecoes",
+        "nike"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000022",
+      "sku": "CSP-022",
+      "slug": "csp-022-selecao-argentina-marinho-e-celeste",
+      "name": "Conjunto de Treino Adidas Seleção Argentina Masculino — Marinho e Celeste",
+      "team": "Seleção Argentina",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Celeste",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-022-selecao-argentina-marinho-e-celeste-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-argentina"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000023",
+      "sku": "CSP-023",
+      "slug": "csp-023-arsenal-cinza-claro-e-marinho",
+      "name": "Conjunto de Treino Adidas Arsenal Masculino — Cinza Claro e Marinho",
+      "team": "Arsenal",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Cinza Claro e Marinho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-023-arsenal-cinza-claro-e-marinho-1.jpg"
+      ],
+      "tags": [
+        "arsenal",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000024",
+      "sku": "CSP-024",
+      "slug": "csp-024-selecao-alemanha-preto-e-branco",
+      "name": "Conjunto de Treino Adidas Seleção Alemanha Masculino — Preto e Branco",
+      "team": "Seleção Alemanha",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Branco",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-024-selecao-alemanha-preto-e-branco-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-alemanha"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000025",
+      "sku": "CSP-025",
+      "slug": "csp-025-arsenal-azul-acinzentado-e-marinho",
+      "name": "Conjunto de Treino Adidas Arsenal Masculino — Azul Acinzentado e Marinho",
+      "team": "Arsenal",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Azul Acinzentado e Marinho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-025-arsenal-azul-acinzentado-e-marinho-1.jpg"
+      ],
+      "tags": [
+        "arsenal",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000026",
+      "sku": "CSP-026",
+      "slug": "csp-026-selecao-brasil-preto-e-verde",
+      "name": "Conjunto de Treino Nike Seleção Brasil Masculino — Preto e Verde",
+      "team": "Seleção Brasil",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Verde",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-026-selecao-brasil-preto-e-verde-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecao-brasil",
+        "selecoes"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000027",
+      "sku": "CSP-027",
+      "slug": "csp-027-santos-marinho-e-dourado",
+      "name": "Conjunto de Treino Umbro Santos Masculino — Marinho e Dourado",
+      "team": "Santos",
+      "league": "Brasileirão",
+      "brand": "Umbro",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Dourado",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-027-santos-marinho-e-dourado-1.jpg"
+      ],
+      "tags": [
+        "santos",
+        "umbro",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000028",
+      "sku": "CSP-028",
+      "slug": "csp-028-selecao-portugal-verde-petroleo",
+      "name": "Conjunto de Treino Nike Seleção Portugal Masculino — Verde Petróleo",
+      "team": "Seleção Portugal",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Verde Petróleo",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-028-selecao-portugal-verde-petroleo-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecao-portugal",
+        "selecoes"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000029",
+      "sku": "CSP-029",
+      "slug": "csp-029-chelsea-preto-e-branco",
+      "name": "Conjunto de Treino Nike Chelsea Masculino — Preto e Branco",
+      "team": "Chelsea",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Branco",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-029-chelsea-preto-e-branco-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "chelsea",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000030",
+      "sku": "CSP-030",
+      "slug": "csp-030-selecao-franca-marinho-e-celeste",
+      "name": "Conjunto de Treino Nike Seleção França Masculino — Marinho e Celeste",
+      "team": "Seleção França",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Celeste",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-030-selecao-franca-marinho-e-celeste-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecoes",
+        "selecao-franca"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000031",
+      "sku": "CSP-031",
+      "slug": "csp-031-selecao-brasil-marinho-e-verde",
+      "name": "Conjunto de Treino Nike Seleção Brasil Masculino — Marinho e Verde",
+      "team": "Seleção Brasil",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Verde",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-031-selecao-brasil-marinho-e-verde-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecao-brasil",
+        "selecoes"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000032",
+      "sku": "CSP-032",
+      "slug": "csp-032-real-madrid-marinho-e-branco-teamgeist",
+      "name": "Conjunto de Treino Adidas Real Madrid Masculino — Marinho e Branco Teamgeist",
+      "team": "Real Madrid",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Branco Teamgeist",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-032-real-madrid-marinho-e-branco-teamgeist-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "real-madrid",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000033",
+      "sku": "CSP-033",
+      "slug": "csp-033-bayern-de-munique-vermelho-e-preto",
+      "name": "Conjunto de Treino Adidas Bayern de Munique Masculino — Vermelho e Preto",
+      "team": "Bayern de Munique",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Vermelho e Preto",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-033-bayern-de-munique-vermelho-e-preto-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "bayern-de-munique",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000034",
+      "sku": "CSP-034",
+      "slug": "csp-034-selecao-brasil-amarelo-e-marinho",
+      "name": "Conjunto de Treino Nike Seleção Brasil Masculino — Amarelo e Marinho",
+      "team": "Seleção Brasil",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Amarelo e Marinho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-034-selecao-brasil-amarelo-e-marinho-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecao-brasil",
+        "selecoes"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000035",
+      "sku": "CSP-035",
+      "slug": "csp-035-barcelona-preto-e-roxo-mamba",
+      "name": "Conjunto de Treino Nike Barcelona Masculino — Preto e Roxo Mamba",
+      "team": "Barcelona",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Roxo Mamba",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-035-barcelona-preto-e-roxo-mamba-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "barcelona",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000036",
+      "sku": "CSP-036",
+      "slug": "csp-036-flamengo-originals-rubro-negro",
+      "name": "Conjunto de Treino Adidas Flamengo Masculino — Originals Rubro-Negro",
+      "team": "Flamengo",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Originals Rubro-Negro",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-036-flamengo-originals-rubro-negro-1.jpg"
+      ],
+      "tags": [
+        "flamengo",
+        "adidas",
+        "brasileirao",
+        "retro"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000037",
+      "sku": "CSP-037",
+      "slug": "csp-037-barcelona-roxo-e-preto-mamba",
+      "name": "Conjunto de Treino Nike Barcelona Masculino — Roxo e Preto Mamba",
+      "team": "Barcelona",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Roxo e Preto Mamba",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-037-barcelona-roxo-e-preto-mamba-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "barcelona",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000038",
+      "sku": "CSP-038",
+      "slug": "csp-038-newcastle-chumbo-e-celeste",
+      "name": "Conjunto de Treino Adidas Newcastle Masculino — Chumbo e Celeste",
+      "team": "Newcastle",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Chumbo e Celeste",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-038-newcastle-chumbo-e-celeste-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "newcastle",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000039",
+      "sku": "CSP-039",
+      "slug": "csp-039-selecao-alemanha-branco-e-preto",
+      "name": "Conjunto de Treino Adidas Seleção Alemanha Masculino — Branco e Preto",
+      "team": "Seleção Alemanha",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Branco e Preto",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-039-selecao-alemanha-branco-e-preto-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-alemanha"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000040",
+      "sku": "CSP-040",
+      "slug": "csp-040-juventus-originals-marinho-e-dourado",
+      "name": "Conjunto de Treino Adidas Juventus Masculino — Originals Marinho e Dourado",
+      "team": "Juventus",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Originals Marinho e Dourado",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-040-juventus-originals-marinho-e-dourado-1.jpg"
+      ],
+      "tags": [
+        "europa",
+        "juventus",
+        "adidas",
+        "retro"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000041",
+      "sku": "CSP-041",
+      "slug": "csp-041-psg-azul-royal-e-branco",
+      "name": "Conjunto de Treino Jordan PSG Masculino — Azul Royal e Branco",
+      "team": "PSG",
+      "league": "Europa",
+      "brand": "Jordan",
+      "category_slug": "conjunto-treino",
+      "edition": "Azul Royal e Branco",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-041-psg-azul-royal-e-branco-1.jpg"
+      ],
+      "tags": [
+        "jordan",
+        "psg",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000042",
+      "sku": "CSP-042",
+      "slug": "csp-042-benfica-preto-e-vermelho",
+      "name": "Conjunto de Treino Adidas Benfica Masculino — Preto e Vermelho",
+      "team": "Benfica",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Vermelho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-042-benfica-preto-e-vermelho-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "benfica",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000043",
+      "sku": "CSP-043",
+      "slug": "csp-043-psg-marinho-e-vermelho",
+      "name": "Conjunto de Treino Nike PSG Masculino — Marinho e Vermelho",
+      "team": "PSG",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Marinho e Vermelho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-043-psg-marinho-e-vermelho-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "psg",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000044",
+      "sku": "CSP-044",
+      "slug": "csp-044-real-madrid-preto-e-branco",
+      "name": "Conjunto de Treino Adidas Real Madrid Masculino — Preto e Branco",
+      "team": "Real Madrid",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Preto e Branco",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-044-real-madrid-preto-e-branco-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "real-madrid",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000045",
+      "sku": "CSP-045",
+      "slug": "csp-045-liverpool-vermelho-e-preto",
+      "name": "Conjunto de Treino Adidas Liverpool Masculino — Vermelho e Preto",
+      "team": "Liverpool",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Vermelho e Preto",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-045-liverpool-vermelho-e-preto-1.jpg"
+      ],
+      "tags": [
+        "liverpool",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000046",
+      "sku": "CSP-046",
+      "slug": "csp-046-selecao-inglaterra-azul-acinzentado-e-marinho",
+      "name": "Conjunto de Treino Nike Seleção Inglaterra Masculino — Azul Acinzentado e Marinho",
+      "team": "Seleção Inglaterra",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-treino",
+      "edition": "Azul Acinzentado e Marinho",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-046-selecao-inglaterra-azul-acinzentado-e-marinho-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecoes",
+        "selecao-inglaterra"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000047",
+      "sku": "CSP-047",
+      "slug": "csp-047-roma-vinho-preto-e-laranja",
+      "name": "Conjunto de Treino Adidas Roma Masculino — Vinho, Preto e Laranja",
+      "team": "Roma",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Vinho, Preto e Laranja",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-047-roma-vinho-preto-e-laranja-1.jpg"
+      ],
+      "tags": [
+        "roma",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000048",
+      "sku": "CSP-048",
+      "slug": "csp-048-lyon-chumbo-e-dourado",
+      "name": "Conjunto de Treino Adidas Lyon Masculino — Chumbo e Dourado",
+      "team": "Lyon",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Chumbo e Dourado",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-048-lyon-chumbo-e-dourado-1.jpg"
+      ],
+      "tags": [
+        "europa",
+        "adidas",
+        "lyon"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000049",
+      "sku": "CSP-049",
+      "slug": "csp-049-bayern-de-munique-chumbo-e-coral",
+      "name": "Conjunto de Treino Adidas Bayern de Munique Masculino — Chumbo e Coral",
+      "team": "Bayern de Munique",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Chumbo e Coral",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-049-bayern-de-munique-chumbo-e-coral-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "bayern-de-munique",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000050",
+      "sku": "CSP-050",
+      "slug": "csp-050-real-madrid-branco-e-preto",
+      "name": "Conjunto de Treino Adidas Real Madrid Masculino — Branco e Preto",
+      "team": "Real Madrid",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-treino",
+      "edition": "Branco e Preto",
+      "description": "Conjunto masculino composto por blusa de treino manga longa 1/4 zip com encaixe de polegar (dedeira) e calça esportiva afunilada com bolsos laterais e ajuste em zíper na barra. Tecido leve, elástico e térmico.",
+      "cost_wholesale": 180.0,
+      "cost_retail": 220.0,
+      "price_card": 349.9,
+      "price_compare_at": 412.88,
+      "price_ml_classic": 389.9,
+      "price_ml_premium": 414.9,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "G1"
+      ],
+      "stock_by_size": {
+        "P": 0,
+        "M": 0,
+        "G": 0,
+        "GG": 0,
+        "G1": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": false,
+      "images": [
+        "assets/products/csp-050-real-madrid-branco-e-preto-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "real-madrid",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000051",
+      "sku": "CSP-051",
+      "slug": "csp-051-real-madrid-i-26-27-branco-e-vinho",
+      "name": "Conjunto Infantil Adidas Real Madrid I 26/27 Branco e Vinho (Camisa + Calção)",
+      "team": "Real Madrid",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 26/27 Branco e Vinho",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-051-real-madrid-i-26-27-branco-e-vinho-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "real-madrid",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000052",
+      "sku": "CSP-052",
+      "slug": "csp-052-selecao-noruega-i-2026-vermelho",
+      "name": "Conjunto Infantil Nike Seleção Noruega I 2026 Vermelho (Camisa + Calção)",
+      "team": "Seleção Noruega",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 2026 Vermelho",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-052-selecao-noruega-i-2026-vermelho-1.jpg"
+      ],
+      "tags": [
+        "selecao-noruega",
+        "nike",
+        "selecoes"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000053",
+      "sku": "CSP-053",
+      "slug": "csp-053-manchester-city-i-25-26-azul-celeste",
+      "name": "Conjunto Infantil Puma Manchester City I 25/26 Azul Celeste (Camisa + Calção)",
+      "team": "Manchester City",
+      "league": "Europa",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 25/26 Azul Celeste",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-053-manchester-city-i-25-26-azul-celeste-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "manchester-city",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000054",
+      "sku": "CSP-054",
+      "slug": "csp-054-corinthians-listrado-alvinegro",
+      "name": "Conjunto Infantil Nike Corinthians Listrado Alvinegro (Camisa + Calção)",
+      "team": "Corinthians",
+      "league": "Brasileirão",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "Listrado Alvinegro",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-054-corinthians-listrado-alvinegro-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "corinthians",
+        "brasileirao"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000055",
+      "sku": "CSP-055",
+      "slug": "csp-055-palmeiras-i-26-27-verde-e-branco",
+      "name": "Conjunto Infantil Puma Palmeiras I 26/27 Verde e Branco (Camisa + Calção)",
+      "team": "Palmeiras",
+      "league": "Brasileirão",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 26/27 Verde e Branco",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-055-palmeiras-i-26-27-verde-e-branco-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "brasileirao",
+        "palmeiras"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000056",
+      "sku": "CSP-056",
+      "slug": "csp-056-flamengo-i-26-27-rubro-negro",
+      "name": "Conjunto Infantil Adidas Flamengo I 26/27 Rubro-Negro (Camisa + Calção)",
+      "team": "Flamengo",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 26/27 Rubro-Negro",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-056-flamengo-i-26-27-rubro-negro-1.jpg"
+      ],
+      "tags": [
+        "flamengo",
+        "adidas",
+        "brasileirao"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000057",
+      "sku": "CSP-057",
+      "slug": "csp-057-selecao-japao-i-2026-azul-royal",
+      "name": "Conjunto Infantil Adidas Seleção Japão I 2026 Azul Royal (Camisa + Calção)",
+      "team": "Seleção Japão",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 2026 Azul Royal",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-057-selecao-japao-i-2026-azul-royal-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecao-japao",
+        "selecoes"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000058",
+      "sku": "CSP-058",
+      "slug": "csp-058-selecao-brasil-i-copa-2026-amarelo",
+      "name": "Conjunto Infantil Nike Seleção Brasil I Copa 2026 Amarelo (Camisa + Calção)",
+      "team": "Seleção Brasil",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Copa 2026 Amarelo",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-058-selecao-brasil-i-copa-2026-amarelo-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecao-brasil",
+        "selecoes"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000059",
+      "sku": "CSP-059",
+      "slug": "csp-059-sao-paulo-ii-listrado-tricolor",
+      "name": "Conjunto Infantil New Balance São Paulo II Listrado Tricolor (Camisa + Calção)",
+      "team": "São Paulo",
+      "league": "Brasileirão",
+      "brand": "New Balance",
+      "category_slug": "conjunto-infantil",
+      "edition": "II Listrado Tricolor",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-059-sao-paulo-ii-listrado-tricolor-1.jpg"
+      ],
+      "tags": [
+        "sao-paulo",
+        "brasileirao",
+        "new-balance"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000060",
+      "sku": "CSP-060",
+      "slug": "csp-060-barcelona-i-blaugrana",
+      "name": "Conjunto Infantil Nike Barcelona I Blaugrana (Camisa + Calção)",
+      "team": "Barcelona",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Blaugrana",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-060-barcelona-i-blaugrana-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "barcelona",
+        "europa"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000061",
+      "sku": "CSP-061",
+      "slug": "csp-061-liverpool-i-vermelho-e-branco",
+      "name": "Conjunto Infantil Adidas Liverpool I Vermelho e Branco (Camisa + Calção)",
+      "team": "Liverpool",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Vermelho e Branco",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-061-liverpool-i-vermelho-e-branco-1.jpg"
+      ],
+      "tags": [
+        "liverpool",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000062",
+      "sku": "CSP-062",
+      "slug": "csp-062-manchester-united-ii-26-27-azul-royal",
+      "name": "Conjunto Infantil Adidas Manchester United II 26/27 Azul Royal (Camisa + Calção)",
+      "team": "Manchester United",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "II 26/27 Azul Royal",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-062-manchester-united-ii-26-27-azul-royal-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "manchester-united",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000063",
+      "sku": "CSP-063",
+      "slug": "csp-063-bayern-de-munique-i-26-27-vermelho-e-branco",
+      "name": "Conjunto Infantil Adidas Bayern de Munique I 26/27 Vermelho e Branco (Camisa + Calção)",
+      "team": "Bayern de Munique",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 26/27 Vermelho e Branco",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-063-bayern-de-munique-i-26-27-vermelho-e-branco-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "bayern-de-munique",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000064",
+      "sku": "CSP-064",
+      "slug": "csp-064-atletico-de-madrid-ii-preto-e-amarelo",
+      "name": "Conjunto Infantil Nike Atlético de Madrid II Preto e Amarelo (Camisa + Calção)",
+      "team": "Atlético de Madrid",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "II Preto e Amarelo",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-064-atletico-de-madrid-ii-preto-e-amarelo-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "atletico-de-madrid",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000065",
+      "sku": "CSP-065",
+      "slug": "csp-065-chelsea-i-26-27-azul-royal",
+      "name": "Conjunto Infantil Nike Chelsea I 26/27 Azul Royal (Camisa + Calção)",
+      "team": "Chelsea",
+      "league": "Europa",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 26/27 Azul Royal",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-065-chelsea-i-26-27-azul-royal-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "chelsea",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000066",
+      "sku": "CSP-066",
+      "slug": "csp-066-arsenal-ii-26-27-azul-marinho",
+      "name": "Conjunto Infantil Adidas Arsenal II 26/27 Azul Marinho (Camisa + Calção)",
+      "team": "Arsenal",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "II 26/27 Azul Marinho",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-066-arsenal-ii-26-27-azul-marinho-1.jpg"
+      ],
+      "tags": [
+        "arsenal",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000067",
+      "sku": "CSP-067",
+      "slug": "csp-067-flamengo-iii-26-27-escudo-remo",
+      "name": "Conjunto Infantil Adidas Flamengo III 26/27 Escudo Remo (Camisa + Calção)",
+      "team": "Flamengo",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "III 26/27 Escudo Remo",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-067-flamengo-iii-26-27-escudo-remo-1.jpg"
+      ],
+      "tags": [
+        "flamengo",
+        "adidas",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000068",
+      "sku": "CSP-068",
+      "slug": "csp-068-selecao-alemanha-i-2026-branco-classico",
+      "name": "Conjunto Infantil Adidas Seleção Alemanha I 2026 Branco Clássico (Camisa + Calção)",
+      "team": "Seleção Alemanha",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 2026 Branco Clássico",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-068-selecao-alemanha-i-2026-branco-classico-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-alemanha"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000069",
+      "sku": "CSP-069",
+      "slug": "csp-069-selecao-mexico-i-2026-verde",
+      "name": "Conjunto Infantil Adidas Seleção México I 2026 Verde (Camisa + Calção)",
+      "team": "Seleção México",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 2026 Verde",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-069-selecao-mexico-i-2026-verde-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-mexico"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000070",
+      "sku": "CSP-070",
+      "slug": "csp-070-arsenal-ii-marinho-raios-azuis",
+      "name": "Conjunto Infantil Adidas Arsenal II Marinho Raios Azuis (Camisa + Calção)",
+      "team": "Arsenal",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "II Marinho Raios Azuis",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-070-arsenal-ii-marinho-raios-azuis-1.jpg"
+      ],
+      "tags": [
+        "arsenal",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000071",
+      "sku": "CSP-071",
+      "slug": "csp-071-ajax-iii-azul-gelo",
+      "name": "Conjunto Infantil Adidas Ajax III Azul Gelo (Camisa + Calção)",
+      "team": "Ajax",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "III Azul Gelo",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-071-ajax-iii-azul-gelo-1.jpg"
+      ],
+      "tags": [
+        "ajax",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000072",
+      "sku": "CSP-072",
+      "slug": "csp-072-vasco-da-gama-i-2026-preto-faixa-diagonal",
+      "name": "Conjunto Infantil Nike Vasco da Gama I 2026 Preto Faixa Diagonal (Camisa + Calção)",
+      "team": "Vasco da Gama",
+      "league": "Brasileirão",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 2026 Preto Faixa Diagonal",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-072-vasco-da-gama-i-2026-preto-faixa-diagonal-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "vasco-da-gama",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000073",
+      "sku": "CSP-073",
+      "slug": "csp-073-corinthians-i-2026-branco-e-preto",
+      "name": "Conjunto Infantil Nike Corinthians I 2026 Branco e Preto (Camisa + Calção)",
+      "team": "Corinthians",
+      "league": "Brasileirão",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 2026 Branco e Preto",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-073-corinthians-i-2026-branco-e-preto-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "corinthians",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000074",
+      "sku": "CSP-074",
+      "slug": "csp-074-milan-iv-especial-preto-e-verde",
+      "name": "Conjunto Infantil Puma Milan IV Especial Preto e Verde (Camisa + Calção)",
+      "team": "Milan",
+      "league": "Europa",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "IV Especial Preto e Verde",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-074-milan-iv-especial-preto-e-verde-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "milan",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000075",
+      "sku": "CSP-075",
+      "slug": "csp-075-sao-paulo-i-branco-tricolor",
+      "name": "Conjunto Infantil New Balance São Paulo I Branco Tricolor (Camisa + Calção)",
+      "team": "São Paulo",
+      "league": "Brasileirão",
+      "brand": "New Balance",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Branco Tricolor",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-075-sao-paulo-i-branco-tricolor-1.jpg"
+      ],
+      "tags": [
+        "sao-paulo",
+        "brasileirao",
+        "new-balance"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000076",
+      "sku": "CSP-076",
+      "slug": "csp-076-palmeiras-ii-26-27-branco-gola-polo",
+      "name": "Conjunto Infantil Puma Palmeiras II 26/27 Branco Gola Polo (Camisa + Calção)",
+      "team": "Palmeiras",
+      "league": "Brasileirão",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "II 26/27 Branco Gola Polo",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-076-palmeiras-ii-26-27-branco-gola-polo-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "brasileirao",
+        "palmeiras"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000077",
+      "sku": "CSP-077",
+      "slug": "csp-077-manchester-city-iv-branco-faixa-vertical",
+      "name": "Conjunto Infantil Puma Manchester City IV Branco Faixa Vertical (Camisa + Calção)",
+      "team": "Manchester City",
+      "league": "Europa",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "IV Branco Faixa Vertical",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-077-manchester-city-iv-branco-faixa-vertical-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "manchester-city",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000078",
+      "sku": "CSP-078",
+      "slug": "csp-078-ajax-ii-marinho-e-dourado",
+      "name": "Conjunto Infantil Adidas Ajax II Marinho e Dourado (Camisa + Calção)",
+      "team": "Ajax",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "II Marinho e Dourado",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-078-ajax-ii-marinho-e-dourado-1.jpg"
+      ],
+      "tags": [
+        "ajax",
+        "adidas",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000079",
+      "sku": "CSP-079",
+      "slug": "csp-079-cruzeiro-ii-branco-e-azul",
+      "name": "Conjunto Infantil Adidas Cruzeiro II Branco e Azul (Camisa + Calção)",
+      "team": "Cruzeiro",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "II Branco e Azul",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-079-cruzeiro-ii-branco-e-azul-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "cruzeiro",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000080",
+      "sku": "CSP-080",
+      "slug": "csp-080-selecao-brasil-ii-azul-royal",
+      "name": "Conjunto Infantil Nike Seleção Brasil II Azul Royal (Camisa + Calção)",
+      "team": "Seleção Brasil",
+      "league": "Seleções",
+      "brand": "Nike",
+      "category_slug": "conjunto-infantil",
+      "edition": "II Azul Royal",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-080-selecao-brasil-ii-azul-royal-1.jpg"
+      ],
+      "tags": [
+        "nike",
+        "selecao-brasil",
+        "selecoes"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000081",
+      "sku": "CSP-081",
+      "slug": "csp-081-selecao-argentina-i-2026-celeste-e-branco",
+      "name": "Conjunto Infantil Adidas Seleção Argentina I 2026 Celeste e Branco (Camisa + Calção)",
+      "team": "Seleção Argentina",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 2026 Celeste e Branco",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-081-selecao-argentina-i-2026-celeste-e-branco-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-argentina"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000082",
+      "sku": "CSP-082",
+      "slug": "csp-082-chivas-guadalajara-i-listrado-vermelho-e-branco",
+      "name": "Conjunto Infantil Puma Chivas Guadalajara I Listrado Vermelho e Branco (Camisa + Calção)",
+      "team": "Chivas Guadalajara",
+      "league": "Mundo",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Listrado Vermelho e Branco",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-082-chivas-guadalajara-i-listrado-vermelho-e-branco-1.jpg"
+      ],
+      "tags": [
+        "chivas-guadalajara",
+        "mundo",
+        "puma"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000083",
+      "sku": "CSP-083",
+      "slug": "csp-083-selecao-brasil-especial-2026-preto-e-azul",
+      "name": "Conjunto Infantil Jordan Seleção Brasil Especial 2026 Preto e Azul (Camisa + Calção)",
+      "team": "Seleção Brasil",
+      "league": "Seleções",
+      "brand": "Jordan",
+      "category_slug": "conjunto-infantil",
+      "edition": "Especial 2026 Preto e Azul",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-083-selecao-brasil-especial-2026-preto-e-azul-1.jpg"
+      ],
+      "tags": [
+        "jordan",
+        "selecao-brasil",
+        "selecoes"
+      ],
+      "featured": true,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000084",
+      "sku": "CSP-084",
+      "slug": "csp-084-atletico-mineiro-i-alvinegro",
+      "name": "Conjunto Infantil Adidas Atlético Mineiro I Alvinegro (Camisa + Calção)",
+      "team": "Atlético Mineiro",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Alvinegro",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-084-atletico-mineiro-i-alvinegro-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "atletico-mineiro",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000085",
+      "sku": "CSP-085",
+      "slug": "csp-085-cruzeiro-treino-azul-turquesa",
+      "name": "Conjunto Infantil Adidas Cruzeiro Treino Azul Turquesa (Camisa + Calção)",
+      "team": "Cruzeiro",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "Treino Azul Turquesa",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-085-cruzeiro-treino-azul-turquesa-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "cruzeiro",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000086",
+      "sku": "CSP-086",
+      "slug": "csp-086-sao-paulo-iii-preto-e-dourado",
+      "name": "Conjunto Infantil New Balance São Paulo III Preto e Dourado (Camisa + Calção)",
+      "team": "São Paulo",
+      "league": "Brasileirão",
+      "brand": "New Balance",
+      "category_slug": "conjunto-infantil",
+      "edition": "III Preto e Dourado",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-086-sao-paulo-iii-preto-e-dourado-1.jpg"
+      ],
+      "tags": [
+        "sao-paulo",
+        "brasileirao",
+        "new-balance"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000087",
+      "sku": "CSP-087",
+      "slug": "csp-087-borussia-dortmund-i-amarelo-e-preto",
+      "name": "Conjunto Infantil Puma Borussia Dortmund I Amarelo e Preto (Camisa + Calção)",
+      "team": "Borussia Dortmund",
+      "league": "Europa",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Amarelo e Preto",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-087-borussia-dortmund-i-amarelo-e-preto-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "borussia-dortmund",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000088",
+      "sku": "CSP-088",
+      "slug": "csp-088-milan-iv-especial-vermelho-e-verde",
+      "name": "Conjunto Infantil Puma Milan IV Especial Vermelho e Verde (Camisa + Calção)",
+      "team": "Milan",
+      "league": "Europa",
+      "brand": "Puma",
+      "category_slug": "conjunto-infantil",
+      "edition": "IV Especial Vermelho e Verde",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-088-milan-iv-especial-vermelho-e-verde-1.jpg"
+      ],
+      "tags": [
+        "puma",
+        "milan",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000089",
+      "sku": "CSP-089",
+      "slug": "csp-089-flamengo-ii-branco-mangas-rubro-negras",
+      "name": "Conjunto Infantil Adidas Flamengo II Branco Mangas Rubro-Negras (Camisa + Calção)",
+      "team": "Flamengo",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "II Branco Mangas Rubro-Negras",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-089-flamengo-ii-branco-mangas-rubro-negras-1.jpg"
+      ],
+      "tags": [
+        "flamengo",
+        "adidas",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000090",
+      "sku": "CSP-090",
+      "slug": "csp-090-flamengo-especial-bege-e-dourado",
+      "name": "Conjunto Infantil Adidas Flamengo Especial Bege e Dourado (Camisa + Calção)",
+      "team": "Flamengo",
+      "league": "Brasileirão",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "Especial Bege e Dourado",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-090-flamengo-especial-bege-e-dourado-1.jpg"
+      ],
+      "tags": [
+        "flamengo",
+        "adidas",
+        "brasileirao"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000091",
+      "sku": "CSP-091",
+      "slug": "csp-091-selecao-alemanha-ii-2026-marinho-e-verde-agua",
+      "name": "Conjunto Infantil Adidas Seleção Alemanha II 2026 Marinho e Verde Água (Camisa + Calção)",
+      "team": "Seleção Alemanha",
+      "league": "Seleções",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "II 2026 Marinho e Verde Água",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-091-selecao-alemanha-ii-2026-marinho-e-verde-agua-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "selecoes",
+        "selecao-alemanha"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000092",
+      "sku": "CSP-092",
+      "slug": "csp-092-manchester-united-i-vermelho-e-branco",
+      "name": "Conjunto Infantil Adidas Manchester United I Vermelho e Branco (Camisa + Calção)",
+      "team": "Manchester United",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I Vermelho e Branco",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-092-manchester-united-i-vermelho-e-branco-1.jpg"
+      ],
+      "tags": [
+        "adidas",
+        "manchester-united",
+        "europa"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000093",
+      "sku": "CSP-093",
+      "slug": "csp-093-juventus-i-26-27-alvinegro-e-dourado",
+      "name": "Conjunto Infantil Adidas Juventus I 26/27 Alvinegro e Dourado (Camisa + Calção)",
+      "team": "Juventus",
+      "league": "Europa",
+      "brand": "Adidas",
+      "category_slug": "conjunto-infantil",
+      "edition": "I 26/27 Alvinegro e Dourado",
+      "description": "Kit infantil completo acompanhando camisa e calção com cós elástico. Malha leve de secagem rápida e toque macio, ideal para jogos, escolinha de futebol e passeio.",
+      "cost_wholesale": 80.0,
+      "cost_retail": 100.0,
+      "price_card": 179.9,
+      "price_compare_at": 212.28,
+      "price_ml_classic": 209.9,
+      "price_ml_premium": 224.9,
+      "sizes": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "stock_by_size": {
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0
+      },
+      "fulfillment_mode": "on_demand",
+      "lead_time_days": 5,
+      "allow_customization": true,
+      "images": [
+        "assets/products/csp-093-juventus-i-26-27-alvinegro-e-dourado-1.jpg"
+      ],
+      "tags": [
+        "europa",
+        "adidas",
+        "juventus"
+      ],
+      "featured": false,
+      "active": true,
+      "sales_30d": 0
+    }
+  ]
+}

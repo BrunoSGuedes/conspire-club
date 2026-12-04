@@ -1,0 +1,14 @@
+{
+  "name": "conspire-club-store",
+  "version": "1.0.0",
+  "description": "E-commerce completo CONSPIRE CLUB (Camisas Tailandesas 1.1, Conjuntos de Treino e Linha Infantil) com Supabase, Mercado Pago, Mercado Livre, Stripe e Asaas.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
